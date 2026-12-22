@@ -7,7 +7,7 @@
 <h1 align="center">X-Filer</h1>
 
 <p align="center">
-  <b>Every cloud and server in one file manager.</b><br/>
+  <b>A file manager with git and your clouds built in.</b><br/>
   For Windows, macOS and Linux.
 </p>
 
@@ -21,16 +21,16 @@
 
 ---
 
-X-Filer puts OneDrive, Dropbox, Yandex Disk, Google Drive, SFTP, FTP, WebDAV,
+X-Filer shows git right in the folder and puts OneDrive, Dropbox, Yandex Disk, Google Drive, SFTP, FTP, WebDAV,
 S3-compatible storage and SMB next to your local folders, with no sync clients.
 
 | | |
 |---|---|
+| **Git where your files are** | See what changed, commit, pull, push, switch branches, restore a file. GitHub, GitLab, Codeberg, Forgejo, Gitea and any server by its link. |
 | **All your storage in one sidebar** | Clouds, servers and network folders open like local folders. iCloud Drive on a Mac, WSL on Windows. |
 | **Copy between clouds** | Progress from the first second, retries and resume. Yandex Disk and Dropbox can fetch a file from another cloud themselves. |
 | **A workspace that fits the job** | Spaces, up to nine panes in any grid, pinned folders and tabs that tidy themselves up. |
 | **The file-manager basics** | Search by name and contents, quick preview, archives as folders, batch rename, undo, folder sizes and a size map. |
-| **Projects with an AI agent** | See what Claude Code changed since your last visit and put a file back, without git or an IDE. |
 | **Local files free forever** | No account and no ads for your own disks. |
 
 > **Status:** public beta. Get it on [x-filer.com](https://x-filer.com/download/?utm_source=github&utm_medium=org_profile&utm_campaign=status)
@@ -60,8 +60,8 @@ S3-compatible storage and SMB next to your local folders, with no sync clients.
 
 <br/>
 
-**X-Filer** — файловый менеджер для Windows, macOS и Linux, в котором все облака и
-серверы собраны в одной боковой панели: Яндекс Диск, OneDrive, Dropbox, Google Диск,
+**X-Filer** — файловый менеджер для Windows, macOS и Linux, в который встроены git и
+ваши облака: правки, коммиты, ветки и история видны прямо в папке, а в боковой панели — Яндекс Диск, OneDrive, Dropbox, Google Диск,
 SFTP, FTP, WebDAV, S3 и SMB. Клиенты синхронизации не нужны. Локальные файлы
 бесплатны навсегда, без аккаунта и рекламы.
 
